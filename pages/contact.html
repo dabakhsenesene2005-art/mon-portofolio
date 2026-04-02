@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contacter Aziz - Développeur IT" />
+  <title>Contact | Aziz Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/contact.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-logo">Aziz<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="projets.html">Projets</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- En-tête -->
+  <div class="page-header">
+    <div class="container">
+      <h1>Me <span class="highlight">Contacter</span></h1>
+      <p>Tu as un projet, une question ou une opportunité ? N'hésite pas à m'écrire.</p>
+    </div>
+  </div>
+
+  <main>
+    <div class="container">
+
+      <div class="contact-layout">
+
+        <!-- ========================
+             INFOS DE CONTACT
+             ======================== -->
+        <aside class="contact-info reveal">
+          <h3>Informations</h3>
+
+          <div class="contact-item">
+            <div class="ci-icon"><i class='bx bx-envelope'></i></div>
+            <div>
+              <span class="ci-label">Email</span>
+              <a href="mailto:aziz@example.com" class="ci-value">aziz@example.com</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="ci-icon"><i class='bx bxl-github'></i></div>
+            <div>
+              <span class="ci-label">GitHub</span>
+              <a href="#" class="ci-value">github.com/aziz</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="ci-icon"><i class='bx bxl-linkedin'></i></div>
+            <div>
+              <span class="ci-label">LinkedIn</span>
+              <a href="#" class="ci-value">linkedin.com/in/aziz</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="ci-icon"><i class='bx bx-map'></i></div>
+            <div>
+              <span class="ci-label">Localisation</span>
+              <span class="ci-value">Disponible en ligne</span>
+            </div>
+          </div>
+
+          <div class="availability">
+            <span class="dot"></span>
+            <span>Disponible pour des stages ou projets freelance</span>
+          </div>
+        </aside>
+
+        <!-- ========================
+             FORMULAIRES
+             ======================== -->
+        <div class="forms-wrap">
+
+          <!-- Onglets -->
+          <div class="form-tabs" role="tablist">
+            <button class="tab-btn active" data-tab="contact" role="tab">
+              <i class='bx bx-envelope'></i> Contact
+            </button>
+            <button class="tab-btn" data-tab="projet" role="tab">
+              <i class='bx bx-rocket'></i> Demande de projet
+            </button>
+          </div>
+
+          <!-- ===== FORMULAIRE 1 : Contact =====  -->
+          <div class="tab-panel active reveal" id="tab-contact">
+            <form id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-nom">Nom complet *</label>
+                  <input
+                    type="text"
+                    id="contact-nom"
+                    name="nom"
+                    placeholder="Jean Dupont"
+                    required
+                    autocomplete="name"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="contact-email">Adresse e-mail *</label>
+                  <input
+                    type="email"
+                    id="contact-email"
+                    name="email"
+                    placeholder="jean@exemple.com"
+                    required
+                    autocomplete="email"
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-sujet">Sujet *</label>
+                <input
+                  type="text"
+                  id="contact-sujet"
+                  name="sujet"
+                  placeholder="Objet de votre message"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message">Message *</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  placeholder="Décrivez votre demande..."
+                  required
+                  rows="6"
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+                <i class='bx bx-send'></i> Envoyer le message
+              </button>
+
+              <p class="form-note">* Champs obligatoires. Les formulaires seront fonctionnels côté serveur prochainement.</p>
+            </form>
+          </div>
+
+          <!-- ===== FORMULAIRE 2 : Demande de projet ===== -->
+          <div class="tab-panel reveal" id="tab-projet">
+            <form id="projetForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="projet-nom">Votre nom *</label>
+                  <input
+                    type="text"
+                    id="projet-nom"
+                    name="nom"
+                    placeholder="Jean Dupont"
+                    required
+                    autocomplete="name"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="projet-email">Votre e-mail *</label>
+                  <input
+                    type="email"
+                    id="projet-email"
+                    name="email"
+                    placeholder="jean@entreprise.com"
+                    required
+                    autocomplete="email"
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="projet-type">Type de projet *</label>
+                <select id="projet-type" name="type" required>
+                  <option value="" disabled selected>-- Choisissez un type --</option>
+                  <option value="site-web">Site web statique</option>
+                  <option value="webapp">Application web</option>
+                  <option value="script">Script / Automatisation</option>
+                  <option value="admin">Administration système</option>
+                  <option value="autre">Autre</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="projet-budget">Budget estimé</label>
+                <select id="projet-budget" name="budget">
+                  <option value="">-- Optionnel --</option>
+                  <option value="<500">Moins de 500 €</option>
+                  <option value="500-2000">500 € – 2000 €</option>
+                  <option value="2000+">Plus de 2000 €</option>
+                  <option value="discuter">À discuter</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="projet-description">Description du projet *</label>
+                <textarea
+                  id="projet-description"
+                  name="description"
+                  placeholder="Décrivez votre projet : objectifs, fonctionnalités souhaitées, délai..."
+                  required
+                  rows="6"
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+                <i class='bx bx-rocket'></i> Soumettre ma demande
+              </button>
+
+              <p class="form-note">* Champs obligatoires. Je vous répondrai sous 48h.</p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">Aziz<span>.</span></div>
+      <nav class="footer-links" aria-label="Navigation pied de page">
+        <a href="../index.html">Accueil</a>
+        <a href="projets.html">Projets</a>
+        <a href="competences.html">Compétences</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="footer-socials">
+        <a href="#" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+        <a href="#" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+        <a href="#" aria-label="Email"><i class='bx bx-envelope'></i></a>
+      </div>
+      <p class="footer-copy">© 2026 Aziz — Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script>
+    /* --- Menu hamburger --- */
+    document.getElementById('navToggle').addEventListener('click', () => {
+      document.getElementById('navLinks').classList.toggle('open');
+    });
+
+    /* --- Reveal au scroll --- */
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    /* --- Onglets --- */
+    const tabs = document.querySelectorAll('.tab-btn');
+    const panels = document.querySelectorAll('.tab-panel');
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => t.classList.remove('active'));
+        panels.forEach(p => p.classList.remove('active'));
+        tab.classList.add('active');
+        document.getElementById('tab-' + tab.dataset.tab).classList.add('active');
+      });
+    });
+
+    /* --- Validation HTML + feedback visuel --- */
+    function setupFormFeedback(formId) {
+      const form = document.getElementById(formId);
+      if (!form) return;
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!form.checkValidity()) {
+          form.reportValidity();
+          return;
+        }
+        /* Simulation d'envoi */
+        const btn = form.querySelector('button[type="submit"]');
+        btn.innerHTML = '<i class="bx bx-check"></i> Message envoyé !';
+        btn.style.background = 'var(--clr-success)';
+        btn.disabled = true;
+        setTimeout(() => {
+          btn.innerHTML = btn.dataset.originalText || 'Envoyer';
+          btn.style.background = '';
+          btn.disabled = false;
+          form.reset();
+        }, 3000);
+      });
+    }
+
+    setupFormFeedback('contactForm');
+    setupFormFeedback('projetForm');
+  </script>
+
+</body>
+</html>

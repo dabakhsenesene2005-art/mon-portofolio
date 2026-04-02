@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio d'Aziz - Développeur & Étudiant en IT" />
+  <title>Aziz | Portfolio Développeur</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Icônes Boxicons -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+
+  <!-- Feuilles de style -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body>
+
+  <!-- ========================
+       NAVIGATION
+       ======================== -->
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Aziz<span>.</span></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="pages/projets.html">Projets</a></li>
+        <li><a href="pages/competences.html">Compétences</a></li>
+        <li><a href="pages/contact.html">Contact</a></li>
+      </ul>
+
+      <!-- Bouton menu hamburger (mobile) -->
+      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu">
+        <span></span>
+        <span></span>
+        <span></span>
+
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========================
+       HERO (Section d'accueil)
+       ======================== -->
+  <header class="hero" id="accueil">
+    <!-- Cercles décoratifs en arrière-plan -->
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+    </div>
+
+    <div class="container hero-content">
+      <div class="hero-text animate-fade-up">
+        <span class="hero-badge"><i class='bx bx-code-alt'></i> Étudiant en IT & Développeur</span>
+        <h1>Bonjour, je suis <br /><span class="highlight">Abdoul Aziz Massène Sène</span></h1>
+        <p class="hero-desc">
+          Passionné par le développement web, les systèmes Linux et l'administration réseau.
+          Je construis des projets concrets pour apprendre et progresser chaque jour.
+        </p>
+        <div class="hero-actions">
+          <a href="pages/projets.html" class="btn btn-primary">
+            <i class='bx bx-rocket'></i> Voir mes projets
+          </a>
+          <a href="pages/contact.html" class="btn btn-outline">
+            <i class='bx bx-envelope'></i> Me contacter
+          </a>
+        </div>
+      </div>
+
+      <!-- Photo / Avatar -->
+       
+      <div class="hero-avatar animate-fade-up" style="animation-delay:0.2s;">
+        <div class="avatar-ring">
+          <div class="avatar-placeholder">
+            <img src="image/InCollage_20260401_205509740.jpg" alt="Photo de profil" class="avatar-image"/>
+          </div>
+        </div>
+        <!-- Badges flottants -->
+        <div class="floating-badge badge-html">HTML/CSS/JAVASCRIPT</div>
+        <div class="floating-badge badge-linux">LINUX / NETWORKING..</div>
+        <div class="floating-badge badge-c">C / PYTHON / JAVA
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Statistiques rapides -->
+    <div class="container">
+      <div class="stats-row reveal">
+        <div class="stat">
+          <span class="stat-num">5+</span>
+          <span class="stat-label">Projets réalisés</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">4+</span>
+          <span class="stat-label">Langages maîtrisés</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">2+</span>
+          <span class="stat-label">Années d'apprentissage</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Motivation</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================
+       À PROPOS
+       ======================== -->
+  <section id="apropos">
+    <div class="container">
+      <div class="about-grid">
+
+        <!-- Timeline de progression -->
+        <div class="timeline reveal">
+          <h3>Ma progression</h3>
+          <div class="timeline-items">
+
+            <div class="tl-item">
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <span class="tl-year">2023</span>
+                <h4>Début en HTML & CSS</h4>
+                <p>Création de mes premières pages web statiques.</p>
+              </div>
+            </div>
+
+            <div class="tl-item">
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <span class="tl-year">2024</span>
+                <h4>Programmation C & Linux</h4>
+                <p>Développement d'un annuaire téléphonique en C avec SQLite.</p>
+              </div>
+            </div>
+
+            <div class="tl-item">
+              <div class="tl-dot"></div>
+              <div class="tl-content">
+                <span class="tl-year">2025</span>
+                <h4>Systèmes & Réseaux et systeme embarqué</h4>
+                <p>Administration Windows Server, TCP/IP, IOT(internet of  things).</p>
+              </div>
+            </div>
+
+            <div class="tl-item">
+              <div class="tl-dot active"></div>
+              <div class="tl-content">
+                <span class="tl-year">2026</span>
+                <h4>PHP & MySQL</h4>
+                <p>Développement web côté serveur et bases de données.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Texte de présentation -->
+        <div class="about-text reveal">
+          <div class="section-title" style="text-align:left;">
+            <h2>À propos <span>de moi</span></h2>
+          </div>
+          <p class="about-bio">
+            Je suis étudiant en informatique, passionné par la création de solutions
+            techniques qui résolvent des problèmes concrets. Mon parcours m'a amené
+            à explorer aussi bien le développement web que l'administration système.
+          </p>
+          <p class="about-bio" style="margin-top:16px;">
+            En dehors du code, je m'intéresse à l'entrepreneuriat et à la création
+            de projets innovants qui ont un impact réel.
+          </p>
+
+          <div class="about-info">
+            <div class="info-item">
+              <i class='bx bx-map'></i>
+              <span>Disponible en ligne</span>
+            </div>
+            <div class="info-item">
+              <i class='bx bx-briefcase'></i>
+              <span>Ouvert aux stages</span>
+            </div>
+            <div class="info-item">
+              <i class='bx bx-graduation'></i>
+              <span>Étudiant en IT</span>
+            </div>
+          </div>
+
+          <a href="#" class="btn btn-outline" style="margin-top:28px;">
+            <i class='bx bx-download'></i> Télécharger mon CV
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================
+       PROJETS (aperçu)
+       ======================== -->
+  <section id="projets" class="projects-preview">
+    <div class="container">
+      <div class="section-title reveal">
+        <h2>Mes <span>Projets</span></h2>
+        <p>Une sélection de mes travaux réalisés en cours et en autonomie.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Projet 1 -->
+        <article class="card project-card reveal">
+          <div class="project-img">
+            <i class='bx bx-terminal'></i>
+          </div>
+          <div class="project-tags">
+            <span class="tag">C</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">Linux</span>
+          </div>
+          <h3>Annuaire téléphonique</h3>
+          <p>Application en C utilisant MySQL pour gérer des contacts : ajout, suppression, recherche et affichage.</p>
+          <div class="project-links">
+            <a href="pages/projets.html" class="btn btn-outline" style="padding:8px 18px;font-size:0.85rem;">
+              <i class='bx bx-link-external'></i> Voir détails
+            </a>
+          </div>
+        </article>
+
+        <!-- Projet 2 -->
+        <article class="card project-card reveal">
+          <div class="project-img">
+            <i class='bx bx-server'></i>
+          </div>
+          <div class="project-tags">
+            <span class="tag">ESP32</span>
+            <span class="tag">Ardduino</span>
+          </div>
+          <h3>Controle d'acces par reconnaissance facial</h3>
+          <p>Configuration d'un environnement ou on connecte des objets physiques au quotidien à Internet .</p>
+          <div class="project-links">
+            <a href="pages/projets.html" class="btn btn-outline" style="padding:8px 18px;font-size:0.85rem;">
+              <i class='bx bx-link-external'></i> Voir détails
+            </a>
+          </div>
+        </article>
+
+        <!-- Projet 3 -->
+        <article class="card project-card reveal">
+          <div class="project-img">
+            <i class='bx bx-lock-alt'></i>
+          </div>
+          <div class="project-tags">
+            <span class="tag">OpenSSL</span>
+            <span class="tag">Linux</span>
+            <span class="tag">VMware</span>
+          </div>
+          <h3>Lab Cryptographie</h3>
+          <p>Mise en place d'un environnement multi-VM pour des expérimentations de cryptographie avec OpenSSL.</p>
+          <div class="project-links">
+            <a href="pages/projets.html" class="btn btn-outline" style="padding:8px 18px;font-size:0.85rem;">
+              <i class='bx bx-link-external'></i> Voir détails
+            </a>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="text-center reveal" style="margin-top:48px;">
+        <a href="pages/projets.html" class="btn btn-primary">
+          <i class='bx bx-grid-alt'></i> Tous mes projets
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================
+       FOOTER
+       ======================== -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">Aziz<span>.</span></div>
+      <nav class="footer-links" aria-label="Navigation pied de page">
+        <a href="index.html">Accueil</a>
+        <a href="pages/projets.html">Projets</a>
+        <a href="pages/competences.html">Compétences</a>
+        <a href="pages/contact.html">Contact</a>
+      </nav>
+      <div class="footer-socials">
+        <a href="#" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+        <a href="#" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+        <a href="#" aria-label="Email"><i class='bx bx-envelope'></i></a>
+      </div>
+      <p class="footer-copy">© 2026 Aziz — Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <!-- ========================
+       JAVASCRIPT
+       ======================== -->
+  <script>
+    /* --- Menu hamburger --- */
+    const toggle = document.getElementById('navToggle');
+    const links  = document.getElementById('navLinks');
+
+    toggle.addEventListener('click', () => {
+      links.classList.toggle('open');
+    });
+
+    /* --- Révélation au scroll --- */
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>

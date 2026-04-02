@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Projets de Aziz - Développeur IT" />
+  <title>Projets | Aziz Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/projets.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-logo">Aziz<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="projets.html">Projets</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- En-tête de page -->
+  <div class="page-header">
+    <div class="container">
+      <h1>Mes <span class="highlight">Projets</span></h1>
+      <p>Projets réalisés en cours et en autonomie — chacun représente une étape de mon apprentissage.</p>
+    </div>
+  </div>
+
+  <main>
+    <div class="container">
+
+      <!-- ========================
+           FORMULAIRE DE RECHERCHE
+           ======================== -->
+      <section class="search-section reveal">
+        <form class="search-form" id="searchForm">
+          <div class="search-input-wrap">
+            <i class='bx bx-search'></i>
+            <input
+              type="search"
+              id="searchInput"
+              placeholder="Rechercher un projet par mot-clé..."
+              aria-label="Rechercher un projet"
+            />
+          </div>
+          <div class="filter-tags" id="filterTags">
+            <button type="button" class="filter-btn active" data-filter="tous">Tous</button>
+            <button type="button" class="filter-btn" data-filter="web">Web</button>
+            <button type="button" class="filter-btn" data-filter="c">C</button>
+            <button type="button" class="filter-btn" data-filter="systeme">Système</button>
+            <button type="button" class="filter-btn" data-filter="reseau">Réseau</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- ========================
+           GRILLE DE PROJETS
+           ======================== -->
+      <section class="projects-full" id="projectsGrid">
+
+        <!-- Projet 1 -->
+        <article class="card project-full-card reveal" data-tags="c systeme">
+          <div class="pfc-header">
+            <div class="pfc-icon"><i class='bx bx-terminal'></i></div>
+            <div class="pfc-meta">
+              <span class="tag">C</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">Linux</span>
+            </div>
+          </div>
+          <h3>Annuaire téléphonique en C</h3>
+          <p>Application console développée en C permettant de gérer un annuaire de contacts via une base de données SQLite. Fonctionnalités : ajout, suppression, modification, recherche et affichage des contacts.</p>
+          <div class="pfc-tech">
+            <strong>Technologies :</strong> C, SQLite3, GCC, Linux
+          </div>
+          <div class="pfc-links">
+            <a href="#" class="btn btn-outline" style="padding:8px 18px;font-size:0.85rem;">
+              <i class='bx bxl-github'></i> GitHub
+            </a>
+          </div>
+        </article>
+
+        <!-- Projet 2 -->
+        <article class="card project-full-card reveal" data-tags="systeme reseau">
+          <div class="pfc-header">
+            <div class="pfc-icon" style="background:rgba(129,140,248,0.1);border-color:rgba(129,140,248,0.2);color:var(--clr-accent)"><i class='bx bx-server'></i></div>
+            <div class="pfc-meta">
+              <span class="tag tag-accent">Windows Server</span>
+              <span class="tag tag-accent">Active Directory</span>
+            </div>
+          </div>
+          <h3>Lab Active Directory</h3>
+          <p>Configuration complète d'un domaine Windows Server avec Active Directory : création d'utilisateurs, gestion des groupes, stratégies GPO, et configuration DNS/DHCP.</p>
+          <div class="pfc-tech">
+            <strong>Technologies :</strong> Windows Server 2022, Active Directory, GPO, VMware
+          </div>
+          <div class="pfc-links">
+            <a href="#" class="btn btn-outline" style="padding:8px 18px;font-size:0.85rem;">
+              <i class='bx bxl-github'></i> GitHub
+            </a>
+          </div>
+        </article>
+
+        <!-- Projet 3 -->
+        <article class="card project-full-card reveal" data-tags="systeme reseau">
+          <div class="pfc-header">
+            <div class="pfc-icon" style="background:rgba(52,211,153,0.1);border-color:rgba(52,211,153,0.2);color:var(--clr-success)"><i class='bx bx-lock-alt'></i></div>
+            <div class="pfc-meta">
+              <span class="tag">OpenSSL</span>
+              <span class="tag">Linux</span>
+              <span class="tag">VMware</span>
+            </div>
+          </div>
+          <h3>Lab Cryptographie OpenSSL</h3>
+          <p>Mise en place d'un environnement multi-VM (Ubuntu/Debian) sur VMware pour expérimenter la cryptographie asymétrique, la génération de certificats et les tunnels chiffrés avec OpenSSL.</p>
+          <div class="pfc-tech">
+            <strong>Technologies :</strong> OpenSSL, Ubuntu, Debian, VirtualBox, VMware
+          </div>
+          <div class="pfc-links">
+            <a href="#" class="btn btn-outline" style="padding:8px 18px;font-size:0.85rem;">
+              <i class='bx bxl-github'></i> GitHub
+            </a>
+          </div>
+        </article>
+
+        <!-- Projet 4 -->
+        <article class="card project-full-card reveal" data-tags="web">
+          <div class="pfc-header">
+            <div class="pfc-icon"><i class='bx bx-globe'></i></div>
+            <div class="pfc-meta">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+            </div>
+          </div>
+          <h3>Portfolio personnel</h3>
+          <p>Ce portfolio — site multipage responsive conçu avec HTML et CSS. Design dark mode, animations CSS, menu hamburger mobile, et déploiement sur GitHub Pages.</p>
+          <div class="pfc-tech">
+            <strong>Technologies :</strong> HTML5, CSS3, GitHub Pages
+          </div>
+          <div class="pfc-links">
+            <a href="#" class="btn btn-outline" style="padding:8px 18px;font-size:0.85rem;">
+              <i class='bx bxl-github'></i> GitHub
+            </a>
+            <a href="../index.html" class="btn btn-primary" style="padding:8px 18px;font-size:0.85rem;">
+              <i class='bx bx-link-external'></i> Voir le site
+            </a>
+          </div>
+        </article>
+
+        <!-- Projet 5 -->
+        <article class="card project-full-card reveal" data-tags="systeme">
+          <div class="pfc-header">
+            <div class="pfc-icon" style="background:rgba(129,140,248,0.1);border-color:rgba(129,140,248,0.2);color:var(--clr-accent)"><i class='bx bx-hdd'></i></div>
+            <div class="pfc-meta">
+              <span class="tag tag-accent">VMware</span>
+              <span class="tag tag-accent">Linux</span>
+            </div>
+          </div>
+          <h3>Virtualisation VMware</h3>
+          <p>Configuration et déploiement de machines virtuelles sur VMware Workstation. Étude des types de provisionnement disque (thin vs thick), gestion des snapshots et des réseaux virtuels NAT/interne.</p>
+          <div class="pfc-tech">
+            <strong>Technologies :</strong> VMware Workstation, Ubuntu, Windows Server
+          </div>
+          <div class="pfc-links">
+            <a href="#" class="btn btn-outline" style="padding:8px 18px;font-size:0.85rem;">
+              <i class='bx bxl-github'></i> GitHub
+            </a>
+          </div>
+        </article>
+
+        <!-- Projet 6 -->
+        <article class="card project-full-card reveal" data-tags="web c">
+          <div class="pfc-header">
+            <div class="pfc-icon" style="background:rgba(52,211,153,0.1);border-color:rgba(52,211,153,0.2);color:var(--clr-success)"><i class='bx bx-store'></i></div>
+            <div class="pfc-meta">
+              <span class="tag">Entrepreneuriat</span>
+              <span class="tag">Design</span>
+            </div>
+          </div>
+          <h3>Projet Les Délices</h3>
+          <p>Création complète d'un concept de restaurant : Business Model Canvas, stratégie 4P, identité visuelle avec logo SVG, et analyse marketing.</p>
+          <div class="pfc-tech">
+            <strong>Technologies :</strong> SVG, HTML, CSS, Business Design
+          </div>
+          <div class="pfc-links">
+            <a href="#" class="btn btn-outline" style="padding:8px 18px;font-size:0.85rem;">
+              <i class='bx bx-link-external'></i> Voir le projet
+            </a>
+          </div>
+        </article>
+
+      </section>
+
+      <!-- Message "aucun résultat" -->
+      <div id="noResults" class="no-results" style="display:none;">
+        <i class='bx bx-search-alt'></i>
+        <p>Aucun projet trouvé pour cette recherche.</p>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">Aziz<span>.</span></div>
+      <nav class="footer-links" aria-label="Navigation pied de page">
+        <a href="../index.html">Accueil</a>
+        <a href="projets.html">Projets</a>
+        <a href="competences.html">Compétences</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="footer-socials">
+        <a href="#" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+        <a href="#" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+        <a href="#" aria-label="Email"><i class='bx bx-envelope'></i></a>
+      </div>
+      <p class="footer-copy">© 2026 Aziz — Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script>
+    /* --- Menu hamburger --- */
+    document.getElementById('navToggle').addEventListener('click', () => {
+      document.getElementById('navLinks').classList.toggle('open');
+    });
+
+    /* --- Reveal au scroll --- */
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    /* --- Recherche par mots-clés --- */
+    const searchInput = document.getElementById('searchInput');
+    const cards = document.querySelectorAll('.project-full-card');
+    const noResults = document.getElementById('noResults');
+
+    function filterProjects() {
+      const query = searchInput.value.toLowerCase().trim();
+      const activeFilter = document.querySelector('.filter-btn.active').dataset.filter;
+      let visible = 0;
+
+      cards.forEach(card => {
+        const text = card.innerText.toLowerCase();
+        const tags = card.dataset.tags || '';
+        const matchSearch = query === '' || text.includes(query);
+        const matchFilter = activeFilter === 'tous' || tags.includes(activeFilter);
+
+        if (matchSearch && matchFilter) {
+          card.style.display = '';
+          visible++;
+        } else {
+          card.style.display = 'none';
+        }
+      });
+
+      noResults.style.display = visible === 0 ? 'flex' : 'none';
+    }
+
+    searchInput.addEventListener('input', filterProjects);
+
+    /* --- Filtres par catégorie --- */
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        filterProjects();
+      });
+    });
+  </script>
+
+</body>
+</html>
